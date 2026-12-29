@@ -153,7 +153,6 @@ Use the download button on this page — it opens the AutoGen 2026 0.7.5 offline
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -161,8 +160,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_autogen-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-*Search tags: autogen 2026 · autogen 2026 free download · autogen 2026 full version · autogen 2026 offline installer · autogen 2026 windows 11 · autogen 2026 windows 10 · autogen 2026 setup · autogen 2026 x64*
 
 ## Credits
 

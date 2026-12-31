@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_autogen-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_autogen-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 AutoGen is Microsoft Research's open-source framework for multi-agent AI applications, and 0.7.5 is the last Python release of the project: the repository github.com/microsoft/autogen had 62,047 stars and 9,486 forks on 28 December 2026, its final push was 12 November 2026, and GitHub now lists it as archived. The code is MIT licensed. Microsoft's successor is the Microsoft Agent Framework (agent-framework 1.29.0, released under the same MIT license), and the migration guide maps the AutoGen concepts onto it one by one.
@@ -27,7 +27,7 @@ AutoGen Studio (autogenstudio 0.4.2.2 on PyPI) is the low-code front end that sh
 ![AutoGen Studio Team Builder canvas with the Component Library listing agents, models, tools and termination conditions, and an AssistantAgent node on the Default Team graph](screenshots/autogen-2026-1.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_autogen-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_autogen-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -158,7 +158,7 @@ Use the download button on this page — it opens the AutoGen 2026 0.7.5 offline
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_autogen-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_autogen-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
